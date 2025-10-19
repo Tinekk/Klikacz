@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Klikacz", "Klikacz\Klikacz.csproj", "{784F2FF1-EB91-4D74-919C-9EB852F111FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|Win32 = Debug|Win32
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|Mixed Platforms.ActiveCfg = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|Mixed Platforms.Build.0 = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|Win32.ActiveCfg = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|x64.ActiveCfg = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|x64.Build.0 = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|x86.ActiveCfg = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Debug|x86.Build.0 = Debug|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|Any CPU.ActiveCfg = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|Any CPU.Build.0 = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|Mixed Platforms.ActiveCfg = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|Mixed Platforms.Build.0 = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|Win32.ActiveCfg = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|x64.ActiveCfg = Release|x64
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|x64.Build.0 = Release|x64
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|x86.ActiveCfg = Release|x86
+		{784F2FF1-EB91-4D74-919C-9EB852F111FD}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {541F3A39-5129-441F-9C1B-5073BD4BC0D3}
+	EndGlobalSection
+EndGlobal
